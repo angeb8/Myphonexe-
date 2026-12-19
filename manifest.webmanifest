@@ -1,7 +1,6 @@
 {
  "name": "M’y Phonexe",
  "short_name": "M’y Phonexe",
- "description": "Service informatique et technologie",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
